@@ -7,7 +7,7 @@ sumanth = {
     "focus": "AI agents that actually do things",
     "team": "Everyone else is AI.",
     "motto": "Ship it. Open-source it. Move on.",
-    "off_screen": ["anime", "manga"],
+    "Love": ["anime", "TUIs"],
 }
 ```
 
