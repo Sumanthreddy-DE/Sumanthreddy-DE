@@ -5,7 +5,7 @@
 ```python
 sumanth = {
     "focus": "AI agents that actually do things",
-    "team": "Everyone else is AI.",
+    "team": "Shadow, Igris. Both are AI Agents.",
     "motto": "Ship it. Open-source it. Move on.",
     "Love": ["anime", "TUIs"],
 }
